@@ -1,6 +1,6 @@
 # Hi, I'm Satya Bhupathiraju 👋
 
-**SDET · AI Agent Builder · Cloud QA**
+· AI Agent Builder 
 
 4+ years building automation frameworks across insurance, banking, e-commerce, and AI/ML-driven systems.
 I don't just test software — I build AI agents that plan tests, generate code, and heal failures autonomously.
